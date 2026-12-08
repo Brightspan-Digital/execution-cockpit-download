@@ -11,8 +11,8 @@ Please note **OK** or **Problem** for each step, and take a screenshot of anythi
 |---|---|---|
 | 1 | Settings → System → About: note the Windows edition and version | Windows 10 or 11, 64-bit |
 | 2 | Optional: in Command Prompt, run `where python` | Ideally "Could not find files". The program must not need Python |
-| 3 | Download `ExecutionCockpit-0.5.1-staging-Setup.exe` from the link you were given | 39.2 MB file in Downloads; note any browser warning |
-| 4 | In PowerShell: `Get-FileHash "$env:USERPROFILE\Downloads\ExecutionCockpit-0.5.1-staging-Setup.exe"` | `C9A2EA03B979C2F0E3C0CDD88BCF67D469FA1E6312F71FC93079DE5C862D9646` |
+| 3 | Download `ExecutionCockpit-0.5.6-staging-Setup.exe` from the link you were given | 40.7 MB file in Downloads; note any browser warning |
+| 4 | In PowerShell: `Get-FileHash "$env:USERPROFILE\Downloads\ExecutionCockpit-0.5.6-staging-Setup.exe"` | `AEEE8F6E08D86B3D614D78B6E3DD75BFDA47A71067486AADA01263EE25E371FA` |
 | 5 | Double-click the installer | "Windows protected your PC" is expected: **More info → Run anyway**. **No** administrator (UAC) prompt. Note any antivirus message |
 | 6 | On the **License Agreement** page, click **View License Agreement** | The complete agreement opens in your web browser. It does not open by itself before you click |
 | 7 | Back in the installer: try **Next** before ticking, then tick **I have read and accept the License Agreement** | **Next** stays greyed out until the box is ticked |
