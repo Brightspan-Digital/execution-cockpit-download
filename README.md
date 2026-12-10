@@ -1,60 +1,75 @@
 # Execution Cockpit
 
-**Fast, consistent order entry and trade management for Interactive Brokers TWS and IB Gateway on Windows.**
+**Fast, safe order execution for Interactive Brokers TWS and IB Gateway on Windows.**
 
-> **0.5.6 Public Preview, for evaluation and free testing**, not the commercial release. **No payment is required:**
-> use the free 7-day trial or a promotional code. The preview takes no payments: **never send real Bitcoin, USDT or
-> any other money.**
+Enter, protect and exit with hotkeys and one-click controls: position sizing in shares, dollars or a percent of your
+cash, protective stops held by Interactive Brokers, partial exits, FLATTEN and EMERGENCY EXIT.
+
+![Execution Cockpit 1.0.0 with a protected position (prices shown are illustrative)](docs/execution-cockpit-1.0.0.png)
 
 ## Download
 
-### [Download Execution Cockpit 0.5.6 for Windows (40.7 MB)](https://github.com/Brightspan-Digital/execution-cockpit-download/releases/download/v0.5.6-preview/ExecutionCockpit-0.5.6-staging-Setup.exe)
+### [Download Execution Cockpit 1.0.0 for Windows (40.7 MB)](https://github.com/Brightspan-Digital/execution-cockpit-download/releases/download/v1.0.0/ExecutionCockpit-1.0.0-Setup.exe)
 
-* File: `ExecutionCockpit-0.5.6-staging-Setup.exe`, 40,707,862 bytes
-* SHA-256: `aeee8f6e08d86b3d614d78b6e3dd75bfda47a71067486aada01263ee25e371fa`
-  ([how to check it](docs/INSTALL.md#2-check-the-download-recommended))
-* Release notes, checksum file and User Guide: [release page](https://github.com/Brightspan-Digital/execution-cockpit-download/releases/tag/v0.5.6-preview)
-* Updating from 0.5.0 or 0.5.1: install 0.5.6 over it. Your settings, hotkeys, safety records and license are kept.
+* File: `ExecutionCockpit-1.0.0-Setup.exe`, 40,710,928 bytes
+* SHA-256: `d2c4428c6bd52fcedf9e218d9186642126ceb5fe8dc8564fc46b742fe26a59bd` ([how to check it](docs/INSTALL.md#2-check-the-download-recommended))
+* Release notes, checksum file and User Guide: [release page](https://github.com/Brightspan-Digital/execution-cockpit-download/releases/tag/v1.0.0)
 
 Windows 10 or 11 (64-bit) · no administrator rights · no Python or other tools needed · works with your own
 Interactive Brokers account through TWS or IB Gateway on the same computer.
 
+## Licenses
+
+Every computer starts with a **free 7-day trial**. After that, buy a license on
+**[executioncockpit.pages.dev](https://executioncockpit.pages.dev)**, paid with Bitcoin:
+
+| Plan | Price | Time |
+|------|-------|------|
+| Monthly | 39.99 USD | 30 days |
+| 3 months | 99.99 USD | 90 days |
+
+Each license works on up to 2 computers. Nothing renews or is charged automatically. First purchases can be refunded
+within 7 days under the [Refund Policy](https://executioncockpit.pages.dev/refunds).
+[Licensing and activation](docs/LICENSING.md) explains every step.
+
+**Your positions are always yours to manage:** a missing or expired license only stops new entries and adding to
+a position. Closing, stops, targets, FLATTEN and EMERGENCY EXIT always work.
+
 ## What it does
 
-* Hotkey and on-screen order entry, including dollar or percent sizing
+* Hotkey and on-screen order entry with position sizing in shares, dollars or a percent of your cash
 * Broker-side or client-side protective stops and take-profit targets
 * Stop moves with one key: up / down in dollars or percent, breakeven, and trail below the current price
-* Hold one stock while you trade others: a held position with a broker-side stop can be parked at IBKR while
-  you load another symbol
+* Hold one stock while you trade others: park a held position at IBKR while you load another symbol
 * Partial exits (25 / 50 / 75 %), FLATTEN and EMERGENCY EXIT
 * Account reconciliation and session recovery after a restart
 
 It places and manages the orders you choose. It does not predict prices, give trading signals or advice, or make
 trading more profitable.
 
-**Your positions are always yours to manage:** a missing or expired license only stops new entries and adding to
-a position. Closing, stops, targets, FLATTEN and EMERGENCY EXIT always work.
-
 ## Get started
 
 1. [Install](docs/INSTALL.md): download, check the SHA-256, run the installer.
-2. [Licensing and activation](docs/LICENSING.md): start the free 7-day trial or use a promotional code.
+2. [Licensing and activation](docs/LICENSING.md): start the free trial, then buy a license on the website.
 3. Practise with an IBKR **Paper** account first.
 
 ## Documentation
 
 * [Installation](docs/INSTALL.md)
 * [Licensing and activation](docs/LICENSING.md)
-* [Release notes 0.5.6](docs/RELEASE-NOTES.md)
+* [Release notes 1.0.0](docs/RELEASE-NOTES.md)
 * [Support](docs/SUPPORT.md)
-* [Friend testing checklist](docs/TESTER-CHECKLIST.md)
-* [License Agreement](docs/LICENSE-AGREEMENT.md) (preliminary, pending professional legal review)
+* [License Agreement](docs/LICENSE-AGREEMENT.md) ·
+  [Terms of Service](https://executioncockpit.pages.dev/terms) ·
+  [Refund Policy](https://executioncockpit.pages.dev/refunds) ·
+  [Privacy Notice](https://executioncockpit.pages.dev/privacy) ·
+  [Risk Disclosure](https://executioncockpit.pages.dev/risk)
 * User Guide: installed with the program (Start menu → Execution Cockpit → User Guide), and on the
-  [release page](https://github.com/Brightspan-Digital/execution-cockpit-download/releases/tag/v0.5.6-preview) as an HTML file.
+  [release page](https://github.com/Brightspan-Digital/execution-cockpit-download/releases/tag/v1.0.0) as an HTML file.
 
 ## About this repository
 
-This repository holds only the Windows downloads and customer documentation for Execution Cockpit, published by
+This repository holds the Windows downloads and customer documentation for Execution Cockpit, published by
 BrightSpan Digital. It contains no source code. Questions and problem reports: [Support](docs/SUPPORT.md).
 
 Trading involves substantial risk of loss. Execution Cockpit is trading software, not investment advice; you are
