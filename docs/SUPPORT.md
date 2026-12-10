@@ -1,13 +1,10 @@
-# Support (Public Preview)
+# Support
 
-Support during the Public Preview is best effort. Your reports decide what gets fixed before the commercial release,
-so they are very welcome.
+## Contact
 
-## Report a problem or ask a question
-
-On the Execution Cockpit download page on GitHub, open the **Issues** tab and click **New issue** (a free GitHub
-account is needed). If the person who shared the download with you gave you another way to reach us, you can use
-that instead.
+* **E-mail:** brightspan.digital@gmail.com. We answer within two business days. For anything about a payment,
+  include your **customer reference** (shown in your account on the website) and the **transaction ID**.
+* **Problem reports:** you can also open an issue on this page's **Issues** tab (a free GitHub account is needed).
 
 Please include:
 
@@ -18,19 +15,16 @@ Please include:
 
 ## Keep private things private
 
-Issues on GitHub are **public**. Do not post:
+Issues on GitHub are **public**. Do not post account numbers, e-mail addresses, passwords, recovery phrases, your
+activation key, anything from `%LOCALAPPDATA%\ExecutionCockpit\license`, or log files. If logs would help, we will
+ask you to send them by e-mail. They are in `%LOCALAPPDATA%\ExecutionCockpit\logs`.
 
-* account numbers, e-mail addresses, passwords or recovery phrases;
-* your activation key or anything from `%LOCALAPPDATA%\ExecutionCockpit\license`;
-* log files. If logs would help, we will ask and arrange a private way to send them. They are in
-  `%LOCALAPPDATA%\ExecutionCockpit\logs`.
-
-Nobody from Execution Cockpit will ever ask for your passwords, recovery phrases or the license folder.
+Nobody from Execution Cockpit will ever ask for your passwords, wallet recovery phrase, private keys, identity
+documents or the license folder.
 
 ## Security problems
 
-If you find a security problem, do not describe it in a public issue. Open an issue that only asks for a private
-contact, and we will reply.
+If you find a security problem, do not describe it in a public issue: e-mail us.
 
 ## Before you report
 
@@ -41,5 +35,7 @@ contact, and we will reply.
   IBKR account.
 * **"No valid license on this computer":** start the trial or activate a key ([Licensing](LICENSING.md)). Exits
   keep working meanwhile.
+* **A payment seems slow:** Bitcoin payments are credited after network confirmation. Do not send a second payment;
+  e-mail us with your customer reference and the transaction ID.
 
 More in the User Guide, section 12 "Troubleshooting" (Start menu → Execution Cockpit → User Guide).
