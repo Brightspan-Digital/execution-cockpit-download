@@ -1,47 +1,47 @@
-# Installing Execution Cockpit 0.5.6 (Public Preview)
+# Installing Execution Cockpit 1.0.0
 
 About 5 minutes. No administrator rights, and nothing else to install: no Python, Git or other tools.
 
 ## Before you start
 
 * Windows 10 or 11, 64-bit, about 300 MB free disk space, a screen at least 1280 pixels wide.
-* An Interactive Brokers account, and TWS or IB Gateway on the same computer. We recommend an IBKR **Paper**
-  account while you try the program.
+* An Interactive Brokers account, and TWS or IB Gateway on the same computer. We recommend practising with an
+  IBKR **Paper** account first.
 
 ## 1. Download
 
-Download `ExecutionCockpit-0.5.6-staging-Setup.exe` (40.7 MB) from the official Execution Cockpit release page on
-GitHub, or from the link you were given. Do not run copies from anywhere else.
+Download `ExecutionCockpit-1.0.0-Setup.exe` (40.7 MB) with **Download for Windows** on
+[executioncockpit.pages.dev](https://executioncockpit.pages.dev), or from the
+[release page](https://github.com/Brightspan-Digital/execution-cockpit-download/releases/tag/v1.0.0). Do not run copies from anywhere else.
 
 ## 2. Check the download (recommended)
 
 Open PowerShell (Start menu → type *PowerShell*) and run:
 
 ```powershell
-Get-FileHash "$env:USERPROFILE\Downloads\ExecutionCockpit-0.5.6-staging-Setup.exe"
+Get-FileHash "$env:USERPROFILE\Downloads\ExecutionCockpit-1.0.0-Setup.exe"
 ```
 
 The `Hash` value must be exactly:
 
 ```
-AEEE8F6E08D86B3D614D78B6E3DD75BFDA47A71067486AADA01263EE25E371FA
+D2C4428C6BD52FCEDF9E218D9186642126CEB5FE8DC8564FC46B742FE26A59BD
 ```
 
-(PowerShell shows it in capitals; `SHA256SUMS.txt` has the same value in lower case.) If it differs, do not run
-the file: download it again from the official page.
+(PowerShell shows it in capitals; the website and `SHA256SUMS.txt` show the same value in lower case.) If it
+differs, do not run the file: download it again from the official page.
 
 ## 3. Run the installer
 
 1. Double-click the installer.
-2. Windows may show **"Windows protected your PC"** (SmartScreen). This happens because the preview installer is
-   not code-signed yet, so its publisher shows as unknown. **If the checksum in step 2 matched**, click
-   **More info → Run anyway**. Never do this for a file you have not checked.
+2. Windows may show **"Windows protected your PC"** (SmartScreen), because the installer is not code-signed yet
+   and its publisher shows as unknown. **If the checksum in step 2 matched**, click **More info → Run anyway**.
+   Never do this for a file you have not checked.
 3. The installer's pages:
    * **Welcome**: close Execution Cockpit first if it is running.
    * **License Agreement**: a short summary. **View License Agreement** opens the complete agreement in your web
-     browser. Tick **I have read and accept the License Agreement**, then click **Next**. The agreement is
-     preliminary, pending professional legal review; it is published with the download and installed with the
-     program.
+     browser. Tick **I have read and accept the License Agreement**, then click **Next**. The same agreement is
+     published on the website and [here](LICENSE-AGREEMENT.md).
    * **Choose Components**: the program (always) and a desktop shortcut (untick it if you do not want one).
    * **Choose Install Location**: keep `%LOCALAPPDATA%\Programs\Execution Cockpit`, your own user folder, so no
      administrator rights are needed.
@@ -71,7 +71,7 @@ API → Settings**. Execution Cockpit connects with API client ID **73**, so giv
 1. Start Execution Cockpit from the Start menu or the desktop shortcut.
 2. Choose **Paper** or **Live** to match the TWS you logged in to, then click **Connect**.
 3. If it asks for your trading account, use **SET UP ACCOUNT…** and pick the account it should trade.
-4. Get a license for new entries: [Licensing and activation](LICENSING.md).
+4. Start the free trial or activate your license: [Licensing and activation](LICENSING.md).
 
 ## Updating
 
