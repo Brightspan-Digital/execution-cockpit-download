@@ -16,8 +16,13 @@ later **Account** or **Renew**) opens the website in your browser.
 | Plan | Price | Time |
 |------|-------|------|
 | Free trial | free | 7 days |
-| Monthly | 39.99 USD | 30 days |
-| 3 months | 99.99 USD | 90 days |
+| Execution Cockpit, monthly | 39.99 USD | 30 days |
+| Execution Cockpit, 3 months | 104.97 USD (34.99 USD a month) | 90 days |
+| Execution Cockpit + Momentum Radar, monthly | 149.99 USD | 30 days |
+| Execution Cockpit + Momentum Radar, 3 months | 389.97 USD (129.99 USD a month) | 90 days |
+
+A plan unlocks only the programs it names. The plan for both programs gives one activation key that activates each
+program.
 
 Prices are those shown on the website when you buy; the price shown is the price you pay. Each license works on up
 to **2 computers**. Nothing renews or is charged automatically: each period is a payment you send yourself, and
@@ -30,8 +35,7 @@ buying early adds the new time after your current time ends. The
 2. Click **Start free trial on this computer**.
 3. The license chip now shows the trial. Hover over it to see when the trial ends.
 
-There is one trial per computer and per account. A trial ends exactly at its end time. A trial started here has no
-website account, so a promotional code cannot be added to it: if you have a code, use option B.
+There is one trial per computer and per account. A trial ends exactly at its end time.
 
 ## Option B: your website account
 
@@ -62,9 +66,10 @@ amount received minus the network fee, and the license time it bought ends.
 
 ## Promotional codes
 
-Promotional codes start with `ECP-` and are entered **only on the website**: **Billing → Promotional code →
-Redeem**, then **Check now** in the License window. If you paste one into the License window, Execution Cockpit says
-so and offers **Open Billing to redeem it**. The code is never sent from the program.
+Promotional codes start with `ECP-`. Paste the code into the License window's key box and click **Redeem code**: its
+time is added to this computer's license at once (the computer needs a license first: the trial or an activation
+key). You can also redeem a code on the website: **Billing → Promotional code → Redeem**, then **Check now** in the
+License window. A code works only on the programs it was made for.
 
 ## Moving to another computer
 
@@ -74,7 +79,7 @@ computer…** forgets the license and this computer's device key. It does not ch
 
 ## Good to know
 
-* Trials and licenses from earlier versions of Execution Cockpit do not carry over to 1.0.0.
+* Trials and licenses from versions before 1.0.0 do not carry over.
 * Execution Cockpit confirms your license in the background and keeps working offline for a limited time. A paid
   license has a 24-hour grace period after its end.
 * If the chip says your computer's clock is earlier than the last trusted time, turn on **Set time automatically**

@@ -5,15 +5,15 @@
 Enter, protect and exit with hotkeys and one-click controls: position sizing in shares, dollars or a percent of your
 cash, protective stops held by Interactive Brokers, partial exits, FLATTEN and EMERGENCY EXIT.
 
-![Execution Cockpit 1.0.0 with a protected position (prices shown are illustrative)](docs/execution-cockpit-1.0.0.png)
+![Execution Cockpit with a protected position (prices shown are illustrative)](docs/execution-cockpit-1.0.0.png)
 
 ## Download
 
-### [Download Execution Cockpit 1.0.0 for Windows (40.7 MB)](https://github.com/Brightspan-Digital/execution-cockpit-download/releases/download/v1.0.0/ExecutionCockpit-1.0.0-Setup.exe)
+### [Download Execution Cockpit 1.0.1 for Windows (40.9 MB)](https://github.com/Brightspan-Digital/execution-cockpit-download/releases/download/v1.0.1/ExecutionCockpit-1.0.1-Setup.exe)
 
-* File: `ExecutionCockpit-1.0.0-Setup.exe`, 40,710,928 bytes
-* SHA-256: `d2c4428c6bd52fcedf9e218d9186642126ceb5fe8dc8564fc46b742fe26a59bd` ([how to check it](docs/INSTALL.md#2-check-the-download-recommended))
-* Release notes, checksum file and User Guide: [release page](https://github.com/Brightspan-Digital/execution-cockpit-download/releases/tag/v1.0.0)
+* File: `ExecutionCockpit-1.0.1-Setup.exe`, 40,874,823 bytes
+* SHA-256: `0d730a91a5edc99dd454666f6c4ed7979ccb7c77ff17d26d231bb0291c5a81ba` ([how to check it](docs/INSTALL.md#2-check-the-download-recommended))
+* Release notes, checksum file and User Guide: [release page](https://github.com/Brightspan-Digital/execution-cockpit-download/releases/tag/v1.0.1)
 
 Windows 10 or 11 (64-bit) · no administrator rights · no Python or other tools needed · works with your own
 Interactive Brokers account through TWS or IB Gateway on the same computer.
@@ -25,8 +25,13 @@ Every computer starts with a **free 7-day trial**. After that, buy a license on
 
 | Plan | Price | Time |
 |------|-------|------|
-| Monthly | 39.99 USD | 30 days |
-| 3 months | 99.99 USD | 90 days |
+| Execution Cockpit, monthly | 39.99 USD | 30 days |
+| Execution Cockpit, 3 months | 104.97 USD (34.99 USD a month) | 90 days |
+| Execution Cockpit + Momentum Radar, monthly | 149.99 USD | 30 days |
+| Execution Cockpit + Momentum Radar, 3 months | 389.97 USD (129.99 USD a month) | 90 days |
+
+A plan unlocks only the programs it names. **Momentum Radar**, the real-time momentum scanner, is also sold on its
+own: [executioncockpit.pages.dev/radar](https://executioncockpit.pages.dev/radar).
 
 Each license works on up to 2 computers. Nothing renews or is charged automatically. First purchases can be refunded
 within 7 days under the [Refund Policy](https://executioncockpit.pages.dev/refunds).
@@ -57,7 +62,7 @@ trading more profitable.
 
 * [Installation](docs/INSTALL.md)
 * [Licensing and activation](docs/LICENSING.md)
-* [Release notes 1.0.0](docs/RELEASE-NOTES.md)
+* [Release notes](docs/RELEASE-NOTES.md)
 * [Support](docs/SUPPORT.md)
 * [License Agreement](docs/LICENSE-AGREEMENT.md) ·
   [Terms of Service](https://executioncockpit.pages.dev/terms) ·
@@ -65,7 +70,7 @@ trading more profitable.
   [Privacy Notice](https://executioncockpit.pages.dev/privacy) ·
   [Risk Disclosure](https://executioncockpit.pages.dev/risk)
 * User Guide: installed with the program (Start menu → Execution Cockpit → User Guide), and on the
-  [release page](https://github.com/Brightspan-Digital/execution-cockpit-download/releases/tag/v1.0.0) as an HTML file.
+  [release page](https://github.com/Brightspan-Digital/execution-cockpit-download/releases/tag/v1.0.1) as an HTML file.
 
 ## About this repository
 

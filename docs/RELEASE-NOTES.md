@@ -1,3 +1,20 @@
+# Execution Cockpit 1.0.1
+
+## New in 1.0.1
+
+* **Promotional codes in the program.** Paste a code (`ECP-…`) into the License window and click **Redeem code**:
+  its time is added to this computer's license at once. Redeeming on the website (Billing → Promotional code) still
+  works.
+* **Plans:** Execution Cockpit, 39.99 USD for 30 days, or 104.97 USD for 90 days (34.99 USD a month). The plan for
+  both programs, **Execution Cockpit + Momentum Radar** (the real-time momentum scanner): 149.99 USD for 30 days, or
+  389.97 USD for 90 days (129.99 USD a month). A plan unlocks only the programs it names; one activation key then
+  activates each of them. Each license works on up to 2 computers. Nothing renews or is charged automatically.
+* **A new program icon.**
+
+Upgrading from 1.0.0: close Execution Cockpit, run the new installer. Your license, settings and logs are kept.
+
+---
+
 # Execution Cockpit 1.0.0
 
 Order entry and trade management for Interactive Brokers TWS / IB Gateway on Windows 10/11 (64-bit). It places and

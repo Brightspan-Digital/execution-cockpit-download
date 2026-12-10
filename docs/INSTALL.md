@@ -1,4 +1,4 @@
-# Installing Execution Cockpit 1.0.0
+# Installing Execution Cockpit 1.0.1
 
 About 5 minutes. No administrator rights, and nothing else to install: no Python, Git or other tools.
 
@@ -10,22 +10,22 @@ About 5 minutes. No administrator rights, and nothing else to install: no Python
 
 ## 1. Download
 
-Download `ExecutionCockpit-1.0.0-Setup.exe` (40.7 MB) with **Download for Windows** on
+Download `ExecutionCockpit-1.0.1-Setup.exe` (40.9 MB) with **Download for Windows** on
 [executioncockpit.pages.dev](https://executioncockpit.pages.dev), or from the
-[release page](https://github.com/Brightspan-Digital/execution-cockpit-download/releases/tag/v1.0.0). Do not run copies from anywhere else.
+[release page](https://github.com/Brightspan-Digital/execution-cockpit-download/releases/tag/v1.0.1). Do not run copies from anywhere else.
 
 ## 2. Check the download (recommended)
 
 Open PowerShell (Start menu → type *PowerShell*) and run:
 
 ```powershell
-Get-FileHash "$env:USERPROFILE\Downloads\ExecutionCockpit-1.0.0-Setup.exe"
+Get-FileHash "$env:USERPROFILE\Downloads\ExecutionCockpit-1.0.1-Setup.exe"
 ```
 
 The `Hash` value must be exactly:
 
 ```
-D2C4428C6BD52FCEDF9E218D9186642126CEB5FE8DC8564FC46B742FE26A59BD
+0D730A91A5EDC99DD454666F6C4ED7979CCB7C77FF17D26D231BB0291C5A81BA
 ```
 
 (PowerShell shows it in capitals; the website and `SHA256SUMS.txt` show the same value in lower case.) If it
